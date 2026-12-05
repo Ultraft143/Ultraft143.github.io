@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gonçalo Dião — Full-stack developer</title>
+  <meta name="description" content="Gonçalo Dião, full-stack developer. Websites, web applications and custom software for businesses, built with React, TypeScript, Java and Spring Boot.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gonçalo Dião — Full-stack developer">
+  <meta property="og:description" content="Websites, web applications and custom software for businesses. React, TypeScript, Java and Spring Boot.">
+  <meta property="og:image" content="assets/img/azeol.webp">
+  <meta name="theme-color" content="#eef0f4">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Plus Jakarta Sans from Bunny Fonts (a GDPR-friendly Google Fonts mirror): the page's only third-party request -->
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<main class="bento">
+
+  <!-- Intro -->
+  <section class="tile intro" aria-labelledby="hi">
+    <div class="avatar"><img src="assets/img/profile.webp" alt="Gonçalo Dião" width="320" height="320"></div>
+    <div>
+      <h1 id="hi">Gonçalo Dião<br><span class="gradient-text">Full-stack developer</span></h1>
+      <p>I design and develop websites, web applications and custom software for businesses, from responsive React and TypeScript interfaces to secure Java and Spring Boot platforms.</p>
+    </div>
+    <span class="pill">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg>
+      Based in Portugal
+    </span>
+  </section>
+
+  <!-- Social -->
+  <a class="tile social github interactive" href="https://github.com/Ultraft143" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2 0 1.9 1.2 1.9 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+    <div><small>GitHub</small><b>@Ultraft143 ↗</b></div>
+  </a>
+  <a class="tile social linkedin interactive" href="https://www.linkedin.com/in/goncalodiao/" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+    <div><small>LinkedIn</small><b>goncalodiao ↗</b></div>
+  </a>
+
+  <!-- Toolbox -->
+  <section class="tile span-2" aria-labelledby="toolbox">
+    <h2 class="eyebrow" id="toolbox">Toolbox</h2>
+    <ul class="chips">
+      <li>React</li><li>TypeScript</li><li>Vite</li><li>HTML &amp; CSS</li><li>MUI</li><li>Tailwind</li>
+      <li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>SQL</li><li>nginx</li><li>AWS</li><li>GitHub Actions</li>
+      <li>Flutter</li><li>Dart</li>
+    </ul>
+  </section>
+
+  <h2 class="sr-only">Projects</h2>
+
+  <!-- Projects: each tile morphs into its full-screen project page (assets/js/main.js) -->
+  <a class="tile project interactive span-2 azeol" href="#azeol" aria-haspopup="dialog">
+    <span class="label">Website rebuild · PT / EN</span><span class="arrow" aria-hidden="true">→</span>
+    <span class="shot"><img src="assets/img/azeol-960.webp" alt="" width="960" height="600" loading="lazy"></span>
+    <h3>Azeol</h3>
+    <p>A legacy CakePHP site replaced with bilingual pre-rendered pages, SEO and a strict security policy, with a content-management backend planned next.</p>
+    <ul class="chips"><li>React</li><li>Pre-rendering</li><li>nginx · AWS</li></ul>
+  </a>
+
+  <a class="tile project interactive span-2 gda" href="#gda" aria-haspopup="dialog">
+    <span class="label">Kiosk + backoffice</span><span class="arrow" aria-hidden="true">→</span>
+    <span class="shot"><img src="assets/img/gda-960.webp" alt="" width="960" height="600" loading="lazy"></span>
+    <h3>GDA Inquiry</h3>
+    <p>A customer-satisfaction kiosk for GDAuto, with an admin app for questions, accounts and responses.</p>
+    <ul class="chips"><li>Spring Boot</li><li>React + MUI</li><li>2FA</li></ul>
+  </a>
+
+  <a class="tile project interactive span-2 smart" href="#smart" aria-haspopup="dialog">
+    <span class="label">Agency site + CMS</span><span class="arrow" aria-hidden="true">→</span>
+    <span class="shot"><img src="assets/img/smart-960.webp" alt="" width="960" height="600" loading="lazy"></span>
+    <h3>SMart Comunicação</h3>
+    <p>An animated agency website with editorial case studies, managed from a custom backoffice.</p>
+    <ul class="chips"><li>HTML/CSS/JS</li><li>Spring Boot</li><li>React</li></ul>
+  </a>
+
+  <a class="tile project interactive span-2 perugel" href="#perugel" aria-haspopup="dialog">
+    <span class="label">Website redesign</span><span class="arrow" aria-hidden="true">→</span>
+    <span class="shot"><img src="assets/img/perugel-960.webp" alt="" width="960" height="600" loading="lazy"></span>
+    <h3>Perugel</h3>
+    <p>perugel.pt rebuilt as a fast static React site with responsive images.</p>
+    <ul class="chips"><li>React 19</li><li>TypeScript</li><li>Vite</li></ul>
+  </a>
+
+  <a class="tile project interactive span-2 radio" href="#radio" aria-haspopup="dialog">
+    <span class="label">Mobile app · Android &amp; iOS</span><span class="arrow" aria-hidden="true">→</span>
+    <span class="app-art">
+      <img class="app-logo" src="assets/img/radio-logo.webp" alt="" width="320" height="320" loading="lazy">
+      <span class="phone"><img src="assets/img/radio-app.webp?v=2" alt="" width="480" height="1019" loading="lazy"></span>
+    </span>
+    <h3>Rádio Carnaval de Torres Vedras</h3>
+    <p>A Flutter app to listen to the Torres Vedras Carnival radio live, with what's playing now and the songs played before.</p>
+    <ul class="chips"><li>Flutter</li><li>Dart</li><li>Live audio</li></ul>
+  </a>
+
+  <a class="tile project interactive span-2 atc" href="#atc" aria-haspopup="dialog">
+    <span class="label">Academic project · 2021–22</span><span class="arrow" aria-hidden="true">→</span>
+    <span class="shot"><img src="assets/img/atc-960.webp" alt="" width="960" height="600" loading="lazy"></span>
+    <h3>ATCCoin</h3>
+    <p>My final project for the Computer Programming vocational course: a working cryptocurrency network with its own blockchain, web wallet, block explorer and mining pool.</p>
+    <ul class="chips"><li>C++</li><li>PHP</li><li>Blockchain</li></ul>
+  </a>
+
+  <!-- About -->
+  <section class="tile span-4 about" aria-labelledby="about">
+    <h2 class="eyebrow" id="about">About</h2>
+    <p>I deliver end-to-end digital solutions for companies: corporate websites, web applications, mobile apps and the custom software that supports their day-to-day operations.</p>
+    <p>On the web, I modernise company websites with a focus on performance, search visibility, accessibility and security.</p>
+    <p>Beyond websites, I build complete software systems on robust Java and Spring Boot backends: REST APIs that serve several applications at once, secure sign-in with mandatory two-factor authentication, user account management, content management, data collection and reporting, and automated email notifications.</p>
+  </section>
+</main>
+
+<footer>© <span id="year">2026</span> Gonçalo Dião · Hosted on GitHub Pages</footer>
+
+<!-- ================= Project pages =================
+     Each is a full-screen <dialog>. Its id matches the tile's href. The tile's .shot
+     (or .app-logo and .phone) flies into .p-shot (or .p-app) when the page opens. -->
+
+<dialog class="profile" id="perugel" aria-labelledby="perugel-title">
+  <button class="p-close" type="button"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <header class="p-hero perugel">
+    <div class="p-intro">
+      <p class="p-kind">Corporate website redesign</p>
+      <h2 class="p-title" id="perugel-title"><span>Perugel</span></h2>
+      <p class="p-sum">perugel.pt rebuilt as a fast static React site with responsive images.</p>
+    </div>
+    <div class="p-shot"><img src="assets/img/perugel.webp" alt="Perugel website home page" width="1440" height="900" loading="lazy"></div>
+  </header>
+  <div class="p-body">
+    <section class="p-row"><h3>Overview</h3><p class="p-lead">A full redesign of perugel.pt, an agri-food company's website, as a fast static React site. The copy and photos come from the old site; the layout, typography and UX are new.</p></section>
+    <section class="p-row"><h3>Highlights</h3>
+      <ul class="p-points">
+        <li>All site copy in a single content file, separate from the layout</li>
+        <li>Responsive WebP images generated from the originals with sharp</li>
+        <li>Self-hosted fonts, so the site makes no Google Fonts requests (GDPR-friendly)</li>
+        <li>Recruitment form that works with or without a form backend</li>
+        <li>Old URLs redirect to the new routes; GitHub Actions deploy</li>
+      </ul></section>
+    <section class="p-row"><h3>Stack</h3><ul class="chips"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>React Router</li><li>GitHub Actions</li></ul></section>
+  </div>
+  <a class="p-next radio" href="#radio"><small>Next project</small><strong>Rádio Carnaval</strong><span class="p-next-arrow" aria-hidden="true">→</span></a>
+</dialog>
+
+<dialog class="profile" id="azeol" aria-labelledby="azeol-title">
+  <button class="p-close" type="button"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <header class="p-hero azeol">
+    <div class="p-intro">
+      <p class="p-kind">Website rebuild in Portuguese and English</p>
+      <h2 class="p-title" id="azeol-title"><span>Azeol</span></h2>
+      <p class="p-sum">A legacy CakePHP site replaced with bilingual pre-rendered pages, SEO and a strict security policy, with a content-management backend planned next.</p>
+    </div>
+    <div class="p-shot"><img src="assets/img/azeol.webp" alt="Azeol website home page" width="1440" height="900" loading="lazy"></div>
+  </header>
+  <div class="p-body">
+    <section class="p-row"><h3>Overview</h3><p class="p-lead">A rebuild of azeol.pt that replaces a CakePHP 2 site from 2014. It keeps the brand identity and updates the layout, typography and UX. Every page is pre-rendered at build time and hydrated in the browser.</p></section>
+    <section class="p-row"><h3>Highlights</h3>
+      <ul class="p-points">
+        <li>Every route pre-rendered in both languages, each with its own title, canonical, hreflang, Open Graph and JSON-LD</li>
+        <li>Generated sitemap and real 404 pages</li>
+        <li>Strict Content-Security-Policy: the build fails if a page contains an inline script</li>
+        <li>No third-party requests, cookies or trackers</li>
+        <li>nginx with security headers; staging and production environments</li>
+      </ul></section>
+    <section class="p-row"><h3>Next phase</h3><p class="p-text">Integration with a content-management backend, so the Azeol team can update products and page content in both languages without a developer, while the site keeps its pre-rendered speed.</p></section>
+    <section class="p-row"><h3>Stack</h3><ul class="chips"><li>React 19</li><li>React Router 7</li><li>TypeScript</li><li>Vite 7</li><li>nginx</li><li>AWS Lightsail</li></ul></section>
+    <section class="p-row"><h3>Links</h3><p class="p-links"><a href="https://azeol.pt" target="_blank" rel="noopener">azeol.pt ↗</a></p></section>
+  </div>
+  <a class="p-next gda" href="#gda"><small>Next project</small><strong>GDA Inquiry</strong><span class="p-next-arrow" aria-hidden="true">→</span></a>
+</dialog>
+
+<dialog class="profile" id="gda" aria-labelledby="gda-title">
+  <button class="p-close" type="button"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <header class="p-hero gda">
+    <div class="p-intro">
+      <p class="p-kind">Survey kiosk + admin backoffice</p>
+      <h2 class="p-title" id="gda-title"><span>GDA Inquiry</span></h2>
+      <p class="p-sum">A customer-satisfaction kiosk for GDAuto, with an admin app for questions, accounts and responses.</p>
+    </div>
+    <div class="p-shot"><img src="assets/img/gda.webp" alt="GDAuto satisfaction survey kiosk start screen" width="1440" height="900" loading="lazy"></div>
+  </header>
+  <div class="p-body">
+    <section class="p-row"><h3>Overview</h3><p class="p-lead">A customer-satisfaction system for GDAuto: tablets show the survey to customers, and an admin backoffice lets the team edit the questionnaire, manage accounts and analyse the responses.</p></section>
+    <section class="p-row"><h3>Highlights</h3>
+      <ul class="p-points">
+        <li>Three apps: a Spring Boot API, a React + MUI backoffice and a React tablet kiosk</li>
+        <li>Edit questions, question types, order and all the kiosk copy without a redeploy</li>
+        <li>Per-tablet questionnaires for sales and workshop</li>
+        <li>Browse and analyse responses, with configurable notification emails</li>
+        <li>Admin accounts with mandatory TOTP two-factor login</li>
+      </ul></section>
+    <section class="p-row"><h3>Stack</h3><ul class="chips"><li>Java 17</li><li>Spring Boot 3</li><li>React</li><li>MUI</li><li>Tailwind</li><li>Vite</li></ul></section>
+  </div>
+  <a class="p-next smart" href="#smart"><small>Next project</small><strong>SMart Comunicação</strong><span class="p-next-arrow" aria-hidden="true">→</span></a>
+</dialog>
+
+<dialog class="profile" id="smart" aria-labelledby="smart-title">
+  <button class="p-close" type="button"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <header class="p-hero smart">
+    <div class="p-intro">
+      <p class="p-kind">Agency website + content backoffice</p>
+      <h2 class="p-title" id="smart-title"><span>SMart Comunicação</span></h2>
+      <p class="p-sum">An animated agency website with editorial case studies, managed from a custom backoffice.</p>
+    </div>
+    <div class="p-shot"><img src="assets/img/smart.webp" alt="SMart Comunicação website home page" width="1440" height="900" loading="lazy"></div>
+  </header>
+  <div class="p-body">
+    <section class="p-row"><h3>Overview</h3><p class="p-lead">The website for SMart Comunicação, a strategy, communication and ESG agency, built from their brand book. A Java API and React backoffice manage the site's content, accounts and blog.</p></section>
+    <section class="p-row"><h3>Highlights</h3>
+      <ul class="p-points">
+        <li>Home page hero with an animated "S" that reacts to the mouse</li>
+        <li>Horizontal accordion portfolio and a filterable projects grid</li>
+        <li>Ten editorial case-study pages and a blog (Espaço SMart)</li>
+        <li>Spring Boot API and React backoffice with 2FA for managing content</li>
+      </ul></section>
+    <section class="p-row"><h3>Stack</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Java</li><li>Spring Boot</li><li>React</li></ul></section>
+    <section class="p-row"><h3>Links</h3><p class="p-links"><a href="https://github.com/Ultraft143/smart-website" target="_blank" rel="noopener">Source on GitHub ↗</a></p></section>
+  </div>
+  <a class="p-next perugel" href="#perugel"><small>Next project</small><strong>Perugel</strong><span class="p-next-arrow" aria-hidden="true">→</span></a>
+</dialog>
+
+<dialog class="profile" id="radio" aria-labelledby="radio-title">
+  <button class="p-close" type="button"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <header class="p-hero radio">
+    <div class="p-intro">
+      <p class="p-kind">Mobile radio app · Android and iOS</p>
+      <h2 class="p-title" id="radio-title"><span>Rádio Carnaval de Torres Vedras</span></h2>
+      <p class="p-sum">A Flutter app to listen to the Torres Vedras Carnival radio live, with what's playing now and the songs played before.</p>
+    </div>
+    <div class="p-app">
+      <img class="app-logo" src="assets/img/radio-logo.webp" alt="Rádio Carnaval logo" width="320" height="320" loading="lazy">
+      <span class="phone"><img src="assets/img/radio-app.webp?v=2" alt="Rádio Carnaval app playing a song, with the recently played list" width="480" height="1019" loading="lazy"></span>
+    </div>
+  </header>
+  <div class="p-body">
+    <section class="p-row"><h3>Overview</h3><p class="p-lead">A mobile app for Rádio Carnaval de Torres Vedras, a station that plays the music of the last 30 years of the Torres Vedras Carnival. Built with Flutter from a single codebase for Android and iOS.</p></section>
+    <section class="p-row"><h3>Highlights</h3>
+      <ul class="p-points">
+        <li>Live stream with play, pause and a loading state</li>
+        <li>Now playing: album art, a scrolling song title and the artist, refreshed every few seconds from the station's API</li>
+        <li>List of recently played songs with their covers</li>
+        <li>Switch between HD and standard-quality audio</li>
+        <li>Side menu with an About page, plus links to the station's site and social media</li>
+      </ul></section>
+    <section class="p-row"><h3>Stack</h3><ul class="chips"><li>Flutter</li><li>Dart</li><li>just_audio</li><li>REST API</li><li>Android</li><li>iOS</li></ul></section>
+    <section class="p-row"><h3>Links</h3><p class="p-links">
+      <a href="https://play.google.com/store/apps/details?id=pt.radiocarnaval.torresvedras" target="_blank" rel="noopener">Google Play ↗</a>
+      <a href="https://radiocarnavaldetorresvedras.com/" target="_blank" rel="noopener">radiocarnavaldetorresvedras.com ↗</a>
+    </p></section>
+  </div>
+  <a class="p-next atc" href="#atc"><small>Next project</small><strong>ATCCoin</strong><span class="p-next-arrow" aria-hidden="true">→</span></a>
+</dialog>
+
+<dialog class="profile" id="atc" aria-labelledby="atc-title">
+  <button class="p-close" type="button"><span>Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <header class="p-hero atc">
+    <div class="p-intro">
+      <p class="p-kind">Academic project · Final course project (PAP)</p>
+      <h2 class="p-title" id="atc-title"><span>ATCCoin</span></h2>
+      <p class="p-sum">A working cryptocurrency network, from the blockchain up to the web wallet, block explorer and mining pool that people use to hold, send and mine it.</p>
+    </div>
+    <div class="p-shot"><img src="assets/img/atc.webp" alt="ATCCoin website home page" width="1440" height="900" loading="lazy"></div>
+  </header>
+  <div class="p-body">
+    <section class="p-row"><h3>Overview</h3><p class="p-lead">ATCCoin was my Prova de Aptidão Profissional (PAP), the final project of the Computer Programming vocational course (Curso Profissional de Programador/a de Informática) at Escola Secundária Madeira Torres, developed from November 2021 to July 2022. I forked the open-source TurtleCoin blockchain, configured it as a new currency, built the services around it and ran the whole network on cloud servers.</p></section>
+    <section class="p-row"><h3>Highlights</h3>
+      <ul class="p-points">
+        <li>Blockchain in C++, forked from TurtleCoin (CryptoNote), with its own name, address prefix, money supply, emission curve, difficulty adjustment and network ports</li>
+        <li>A network of Linux nodes running the daemon, a command-line wallet and a miner, developed on Hetzner and moved to AWS for production</li>
+        <li>Web wallet in PHP and MySQL: creating an account also creates a wallet on the blockchain, then balance, sending coins, wallet optimisation, light and dark themes and password changes, all through the JSON wallet API</li>
+        <li>Block explorer with network statistics and charts, transaction lookup, pool statistics and a public API for height, hash rate, reward and supply</li>
+        <li>Mining pool website with live dashboard, worker statistics, payments, top miners, a return calculator and setup guides</li>
+        <li>Security: Google reCAPTCHA v2 on the forms and prepared statements against SQL injection</li>
+        <li>Versioned Linux and Windows releases published on GitHub</li>
+      </ul></section>
+    <section class="p-row"><h3>Screens</h3>
+      <div class="p-gallery">
+        <figure><img src="assets/img/atc-wallet.webp" alt="ATCCoin web wallet showing the balance and the send form" width="960" height="600" loading="lazy"><figcaption>Web wallet</figcaption></figure>
+        <figure><img src="assets/img/atc-explorer.webp" alt="ATCCoin block explorer listing the most recent blocks" width="960" height="600" loading="lazy"><figcaption>Block explorer</figcaption></figure>
+        <figure><img src="assets/img/atc-pool.webp" alt="ATCCoin mining pool dashboard with network and pool statistics" width="960" height="600" loading="lazy"><figcaption>Mining pool</figcaption></figure>
+      </div></section>
+    <section class="p-row"><h3>Recognition</h3><p class="p-text">Submitted to PAPTICe, the national competition for final projects in ICT courses run by ANPRI, the Portuguese association of computer science teachers.</p></section>
+    <section class="p-row"><h3>What it gave me</h3><p class="p-text">Taking a project from source code to a live public network meant learning Linux server administration, cloud deployment, API integration and web security on my own. They are the foundations of the systems I build for clients today.</p></section>
+    <section class="p-row"><h3>Stack</h3><ul class="chips"><li>C++</li><li>CMake</li><li>Linux</li><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>HTML/CSS</li><li>Node.js</li><li>AWS</li></ul></section>
+    <section class="p-row"><h3>Links</h3><p class="p-links">
+      <a href="https://github.com/ATC-Coin/ATC-Coin" target="_blank" rel="noopener">Source code on GitHub ↗</a>
+      <a href="https://github.com/ATC-Coin/ATC-Coin/releases/tag/v0.8" target="_blank" rel="noopener">Release v0.8 ↗</a>
+    </p></section>
+  </div>
+  <a class="p-next azeol" href="#azeol"><small>Next project</small><strong>Azeol</strong><span class="p-next-arrow" aria-hidden="true">→</span></a>
+</dialog>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
