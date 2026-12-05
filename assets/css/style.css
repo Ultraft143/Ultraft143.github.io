@@ -105,6 +105,8 @@ img { display: block; max-width: 100%; }
     radial-gradient(circle at calc(var(--bar) * 1.18) 50%, #febc2e calc(var(--bar) * .18), transparent calc(var(--bar) * .18 + .5px)),
     radial-gradient(circle at calc(var(--bar) * 1.81) 50%, #28c840 calc(var(--bar) * .18), transparent calc(var(--bar) * .18 + .5px));
 }
+/* Screenshots sit in a <picture> that swaps in a phone-size capture on small screens */
+.shot picture, .p-shot picture { display: contents; }
 .project .shot img { width: 100%; height: calc(100% - var(--bar)); object-fit: cover; object-position: top; }
 .project:hover .shot { transform: translateY(-6px) scale(1.01); }
 .project h3 { font-size: 30px; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; position: relative; margin-top: 24px; align-self: flex-start; }
@@ -284,7 +286,8 @@ main { will-change: transform; }
   .tile { padding: 22px; }
   .social { min-height: 140px; }
   .social b { font-size: 16px; }
-  .project .shot { height: 180px; margin-right: -48px; }
+  /* Phone-size captures: show their top part, at full width, without bleeding off the tile */
+  .project .shot { height: 340px; margin-right: 0; }
   .project h3 { font-size: 26px; }
   .app-art { gap: 20px; height: 200px; }
   .app-logo { width: 104px; margin-top: 28px; }
@@ -292,6 +295,7 @@ main { will-change: transform; }
   .p-close { top: 14px; right: 14px; }
   .p-hero { padding-top: 84px; }
   .p-shot { --bar: 22px; border-radius: 10px 10px 0 0; }
+  .p-shot img { aspect-ratio: 780 / 1120; }
   .p-app { gap: 24px; padding-bottom: 36px; }
   .p-app .app-logo { width: 96px; }
   .p-app .phone { --ph: min(320px, 40vh); --edge: 6px; border-radius: 28px; }

@@ -18,7 +18,7 @@ Then open http://localhost:8124.
 | `index.html` | The whole page: intro, links, toolbox, project tiles and the full-screen project pages |
 | `assets/css/style.css` | Styles (bento grid, project tiles, project pages and their entrance, responsive rules) |
 | `assets/js/main.js` | Opens a project page when its tile is clicked or the URL has `#<project>`, growing the page out of the tile while its screenshot flies into place (pages just appear when reduced motion is on) |
-| `assets/img/` | Project screenshots: `<name>.webp` (1440×900, project pages) and `<name>-960.webp` (tiles) |
+| `assets/img/` | Project screenshots: `<name>.webp` (1440×900, project pages), `<name>-960.webp` (tiles) and `<name>-mobile.webp` (780×1120 phone-size capture, used on screens up to 600 px) |
 | `proposals/` | The four original style mockups. Local only (in `.gitignore`), not published |
 
 ## Adding or editing a project
